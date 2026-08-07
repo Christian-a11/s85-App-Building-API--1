@@ -21,7 +21,7 @@ app.use(express.json());
 
 // Routes
 app.use("/users", userRoutes);
-app.use("/workout", workoutRoutes);
+app.use("/workouts", workoutRoutes);
 // Server
 if (require.main === module) {
   app.listen(process.env.PORT, () =>
